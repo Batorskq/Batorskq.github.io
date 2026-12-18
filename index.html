@@ -360,6 +360,42 @@
     <div class="pub-list">
 
       <div class="pub-card">
+        <a class="pub-thumb" href="https://arxiv.org/abs/2605.29678" target="_blank" rel="noopener" aria-label="Spurious Prompts: Can Irrelevant Prompts Steer Large Language Models? (paper)">
+          <img src="img/spurious.jpg" alt="Spurious prompt search: an LLM generator proposes task-unrelated prompts, a validator filters them, the target model scores them and the top-K are mutated; on MuSR a murder-mystery task ends up solved with a prompt about weaving threads on a loom" loading="lazy" />
+          <span class="pub-thumb-zoom" aria-hidden="true"><img src="img/spurious.jpg" alt="" loading="lazy" /></span>
+        </a>
+        <div class="pub-body">
+          <div class="pub-title">Spurious Prompts: Can Irrelevant Prompts Steer Large Language Models?</div>
+          <div class="pub-authors"><span class="me">P. Batorski</span>, A. Pourhadi, J. Sarosiek, P. Spurek, P. Swoboda</div>
+          <div class="pub-venue"><span class="venue-name">ICLR</span> 🔥 · 2027</div>
+          <div class="pub-links">
+            <a class="pub-btn" href="https://arxiv.org/abs/2605.29678" target="_blank" rel="noopener"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> Paper</a>
+            <a class="pub-btn" href="https://github.com/Batorskq/spurious" target="_blank" rel="noopener"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16,18 22,12 16,6"/><polyline points="8,6 2,12 8,18"/></svg> Code</a>
+            <button class="pub-btn pub-abs-toggle" type="button" aria-expanded="false"><svg class="chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9,6 15,12 9,18"/></svg> Abstract</button>
+          </div>
+          <div class="pub-abstract" hidden><p>Large language models are highly sensitive to prompts, but this sensitivity is usually studied through task-relevant instructions, demonstrations, or reasoning cues. In this paper, we study a different form of prompt sensitivity: whether prompts that are semantically unrelated to the task can nevertheless steer model behavior. We call them spurious prompts and show their surprising efficacy. We also propose a simple black-box search procedure for discovering them. Across reasoning and question-answering benchmarks, using models ranging from 0.8B to 27B parameters and spanning three model families, we show that spurious prompts can improve performance, often matching or outperforming standard prompting baselines and task-aware prompt optimization. We further show that they can steer models toward unintended behaviors, such as repeatedly selecting the first answer option, producing incorrect answers, returning an even, prime or small number without explicitly instructing the model to do so. These findings reveal a new kind of prompt sensitivity: LLMs can be systematically steered by prompts that are unrelated to the task they are asked to solve.</p></div>
+        </div>
+      </div>
+
+      <div class="pub-card">
+        <a class="pub-thumb" href="https://arxiv.org/abs/2609.37015" target="_blank" rel="noopener" aria-label="RBF-GNN: Rational Basis Functions for Pseudo-Coordinate based Graph Convolutions (paper)">
+          <img src="img/rbfgnn.png" alt="RBF-GNN: each graph edge carries a pseudo-coordinate at which K learnable rational basis functions are evaluated; their values mix the weight matrices into an edge-specific convolution kernel" loading="lazy" />
+          <span class="pub-thumb-zoom" aria-hidden="true"><img src="img/rbfgnn.png" alt="" loading="lazy" /></span>
+        </a>
+        <div class="pub-body">
+          <div class="pub-title">RBF-GNN: Rational Basis Functions for Pseudo-Coordinate based Graph Convolutions</div>
+          <div class="pub-authors"><span class="me">P. Batorski</span>, A. Pourhadi, P. Swoboda</div>
+          <div class="pub-venue"><span class="venue-name">ICLR</span> 🔥 · 2027</div>
+          <div class="pub-links">
+            <a class="pub-btn" href="https://arxiv.org/abs/2609.37015" target="_blank" rel="noopener"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15,3 21,3 21,9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> Paper</a>
+            <a class="pub-btn" href="https://github.com/pawelswoboda/RationalBasisCNN" target="_blank" rel="noopener"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16,18 22,12 16,6"/><polyline points="8,6 2,12 8,18"/></svg> Code</a>
+            <button class="pub-btn pub-abs-toggle" type="button" aria-expanded="false"><svg class="chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9,6 15,12 9,18"/></svg> Abstract</button>
+          </div>
+          <div class="pub-abstract" hidden><p>We propose RBF-GNN, a new pseudo-coordinate based graph neural network architecture that takes into account Euclidean, spherical or angular coordinates and uses them to induce a powerful spatial inductive bias. Similar in architecture to SplineCNN, we improve upon the latter by replacing the less efficient sparse-activation based B-splines whose number grows exponentially with dimension by rational Padé basis functions. For effective training we propose a spline-subspace initialization and a variance-preserving weight rescaling. Experimentally, we evaluate on a number of popular neural network architectures that use SplineCNNs. We replace only the SplineCNNs with RBF-GNN. We achieve improved results, including on semantic keypoint matching, shape matching, event based camera computer vision tasks.</p></div>
+        </div>
+      </div>
+
+      <div class="pub-card">
         <a class="pub-thumb" href="https://arxiv.org/abs/2608.05872" target="_blank" rel="noopener" aria-label="MACRO: Markov Chain Routing of Transformer Layers (paper)">
           <img src="img/macro.png" alt="MACRO route on Qwen3-1.7B for GSM8K: the baseline runs all 28 layers once and scores 43.44%, while the MACRO route rewinds from L7 to L3, runs 33 layers and scores 69.52%" loading="lazy" />
           <span class="pub-thumb-zoom" aria-hidden="true"><img src="img/macro.png" alt="" loading="lazy" /></span>
